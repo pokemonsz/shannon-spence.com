@@ -227,6 +227,28 @@ footer {
   line-height: 1.5;
 }
 
+/* =========================================================
+   HOMEPAGE-ONLY WELCOME BANNER
+   ========================================================= */
+
+.home-welcome {
+  max-width: 1000px;
+  border-radius: 0;
+  box-shadow: none;
+  justify-content: flex-end;
+}
+
+.home-welcome::before {
+  display: none;
+}
+
+.home-welcome-overlay {
+  align-self: center;
+  margin: 0 12px 0 0;
+  border-radius: 20px;
+  box-shadow: 0 6px 16px rgba(57, 89, 172, 0.4);
+  background: #fff3fc;
+}
 
 /* =========================================================
    GENERAL SECTIONS
